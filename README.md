@@ -1,3 +1,9 @@
+- **Data Modeling & SQL Analysis:** Migrated 56,000+ housing records into PostgreSQL 18 (pgAdmin 4), cleaned and normalized data into ownerinfo, propertyinfo, and saleinfo tables, and performed SQL exploration, feature engineering, and reporting views in DBeaver (using Python selectively for visualization).
+
+- **Market & Revenue Insights:** Uncovered drivers behind 2013–2014 losses vs. 2015–2016 growth ($487.5M Single Family net revenue in 2016 and $240K peak summer prices), and exported a targeted Excel list of top 16 repeat VIP buyers.
+
+- **BI & Executive Storytelling:** Designed an 11-worksheet Tableau Desktop dashboard ($201K median sale price, $29K median net revenue, 74.89% profitable deals) and delivered an executive report and presentation.
+
 # 🏙 Nashville Real Estate: From Raw Data to Executive Insights
 
 ## 📚 Table of Contents
