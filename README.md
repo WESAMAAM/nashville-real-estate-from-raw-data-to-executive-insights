@@ -23,7 +23,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 
 ## <a id="-database-configuration-and-data-loading"></a> Stage 1: Database Configuration and Data Loading
 
-- [Stage 1 Detailed Documentation](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/01_Database%20Configuration%20and%20Data%20Loading.md)
+- [Stage 1 Detailed Documentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/1%20Database%20Configuration%20and%20Data%20Loading.md)
   
 **What Was Done:** Converted the raw Excel dataset to CSV, built the `NashvilleHousingData` database in PostgreSQL 18 via pgAdmin 4, defined a 19-column staging table, and connected DBeaver for SQL operations.
 
@@ -33,7 +33,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 
 ## <a id="-stage-2-data-cleaning-transformation-and-normalization"></a> Stage 2: Data Cleaning, Transformation, and Normalization
 
-- [Stage 2 Detailed Documentation](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/02_Data%20Cleaning%20and%20Normalization.md)
+- [Stage 2 Detailed Documentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/2%20Data%20Cleaning%20and%20Normalization.md)
   
 **What Was Done:** Populated missing property addresses via self-joins, split composite property and owner addresses into atomic street, city, and state columns, standardized `SoldAsVacant` flags, cleaned `ParcelID` strings with regular expressions, converted land area from acres to square meters, removed initial duplicates, and decomposed the flat table into a normalized 3-table relational schema before dropping the staging table.
 
@@ -43,7 +43,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 
 ## <a id="-stage-3-exploratory-data-analysis-feature-engineering-and-business-insights"></a> Stage 3: Exploratory Data Analysis, Feature Engineering, and Business Insights
 
-- [Stage 3 Detailed Documentation](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/03_Exploratory%20Data%20Analysis%2C%20Feature%20Engineering%2C%20and%20Business%20Insights.md)
+- [Stage 3 Detailed Documentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/3%20Exploratory%20Data%20Analysis%2C%20Feature%20Engineering%2C%20and%20Business%20Insights.md)
   
 **What Was Done:** Purged 4,000 redundant sales transactions, engineered new analytical features (price tiers, net income margins, profitability status, and 6 architectural age eras), built SQL reporting views, and analyzed market trends using Python.
 
@@ -59,7 +59,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 
 ## <a id="-stage-4-data-visualization-interactive-dashboarding-and-executive-presentation"></a> Stage 4: Data Visualization, Interactive Dashboarding, and Executive Presentation
 
-- [Stage 4 Detailed Documentation](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/04_Data%20Visualization%2C%20Interactive%20Dashboarding%2C%20and%20Executive%20Presentation.md)
+- [Stage 4 Detailed Documentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/4%20Data%20Visualization%2C%20Interactive%20Dashboarding%2C%20and%20Executive%20Presentation.md)
   
 **What Was Done:** Connected Tableau Desktop directly to PostgreSQL in Extract mode, linked the 3 relational tables, built 11 specialized worksheets, assembled a 3-column executive dashboard, and recorded a full strategic presentation in Google Slides to stakeholders.
 
@@ -73,7 +73,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 - [Click Here To Go To The Dashborad](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/NREMP_Dashboard.gif) Unfortunately, I didn't find any way to share the full dashboard with Tableau Free Edition.
 
 ## <a id="-repository-structure-and-detailed-documentation"></a> Repository Structure and Detailed Documentation
-- [Stage 1: Database Configuration and Data Loading](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/01_Database%20Configuration%20and%20Data%20Loading.md)
-- [Stage 2: Data Cleaning, Transformation, and Normalization](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/02_Data%20Cleaning%20and%20Normalization.md)
-- [Stage 3: Exploratory Data Analysis, Feature Engineering, and Business Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/03_Exploratory%20Data%20Analysis%2C%20Feature%20Engineering%2C%20and%20Business%20Insights.md)
-- [Stage 4: Data Visualization, Interactive Dashboarding, and Executive Presentation](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/04_Data%20Visualization%2C%20Interactive%20Dashboarding%2C%20and%20Executive%20Presentation.md)
+- [Stage 1: Database Configuration and Data Loading](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/1%20Database%20Configuration%20and%20Data%20Loading.md)
+- [Stage 2: Data Cleaning, Transformation, and Normalization](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/2%20Data%20Cleaning%20and%20Normalization.md)
+- [Stage 3: Exploratory Data Analysis, Feature Engineering, and Business Insights](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/3%20Exploratory%20Data%20Analysis%2C%20Feature%20Engineering%2C%20and%20Business%20Insights.md)
+- [Stage 4: Data Visualization, Interactive Dashboarding, and Executive Presentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/4%20Data%20Visualization%2C%20Interactive%20Dashboarding%2C%20and%20Executive%20Presentation.md)
