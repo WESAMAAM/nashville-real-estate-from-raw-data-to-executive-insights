@@ -45,7 +45,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 
 - [Stage 3 Detailed Documentation](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/3%20Exploratory%20Data%20Analysis%2C%20Feature%20Engineering%2C%20and%20Business%20Insights.md)
   
-**What Was Done:** Purged 4,000 redundant sales transactions, engineered new analytical features (price tiers, net income margins, profitability status, and 6 architectural age eras), built SQL reporting views, and analyzed market trends using Python.
+**What Was Done:** Purged 4,000 redundant sales transactions, engineered new analytical features (price tiers, net income margins, profitability status, and 6 architectural age eras), built SQL reporting views, and analyzed market trends using SQL.
 
 **Final Outcome and Core Discoveries:**
 * **Why 2013 and 2014 Had Negative Returns:** Severe losses from vacant land sales (losing $54.5 million in 2014 alone) and newly constructed post-2009 properties (losing nearly $98 million in 2013 and $96 million in 2014).
