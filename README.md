@@ -19,7 +19,7 @@
 **"Exploratory Data analysis was mainly done in DBeaver (SQL), while Python was used strictly for some visualizations."**
 
 ## <a id="-project-summary"></a> Project Summary
-Data analysis, exploratory analysis, and business intelligence project on over 56,000 housing transactions in Nashville. Raw spreadsheet records were migrated into PostgreSQL, cleaned and normalized into a relational schema using SQL, analyzed with Python to solve key financial questions, and delivered through an interactive Tableau dashboard and executive presentation.
+Data analysis, exploratory analysis, and business intelligence project on over 56,000 housing transactions in Nashville. Raw spreadsheet records were migrated into PostgreSQL, cleaned and normalized into a relational schema using SQL, analyzed with SQL to solve key financial questions, and delivered through an interactive Tableau dashboard and executive presentation.
 
 ## <a id="-database-configuration-and-data-loading"></a> Stage 1: Database Configuration and Data Loading
 
