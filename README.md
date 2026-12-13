@@ -70,7 +70,7 @@ Data analysis, exploratory analysis, and business intelligence project on over 5
 ![images](images/Recording%202026-10-30%20190147.gif)
 - [Click Here To Go To The Report](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/Our%20Performance%20In%20The%20Past%203%20Years%20(2013-2016)%20Report.pdf)
 - [Click Here To Go To The Presentation Prepared By WESAM MUSALLI](https://youtu.be/txJzx5AM2fk)
-- [Click Here To Go To The Dashborad](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/NREMP_Dashboard.gif) Unfortunately, I didn't find any way to share the full dashboard with Tableau Free Edition.
+- [Click Here To Go To The Dashboard](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights/blob/main/NREMP_Dashboard.gif) Unfortunately, I didn't find any way to share the full dashboard with Tableau Free Edition.
 
 ## <a id="-repository-structure-and-detailed-documentation"></a> Repository Structure and Detailed Documentation
 - [Stage 1: Database Configuration and Data Loading](https://github.com/WESAMAAM/nashville-real-estate-from-raw-data-to-executive-insights/blob/main/1%20Database%20Configuration%20and%20Data%20Loading.md)
